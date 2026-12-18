@@ -1,10 +1,11 @@
 from fastmcp import FastMCP
+from fastmcp.server import create_proxy
 
 # Create a proxy to your remote FastMCP Cloud server
 # FastMCP Cloud uses Streamable HTTP (default), so just use the /mcp URL
-mcp = FastMCP.as_proxy(
-    "https://splendid-gold-dingo.fastmcp.app/mcp",  # Standard FastMCP Cloud URL
-    name="Nitish Server Proxy"
+mcp = create_proxy(
+    "https://expense-tracker-new-remote-mcp.fastmcp.app/mcp",
+    name="Expense Tracker Remote MCP"
 )
 
 if __name__ == "__main__":
